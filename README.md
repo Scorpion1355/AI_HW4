@@ -1,6 +1,6 @@
 # UCU AI Homework 4 — Ukrainian math word problems
 
-The [final notebook](release/final_notebook/homework4.ipynb) runs the two Gemma 3 4B IT adapters and evaluates the fraction policies. The [published report](https://scorpion1355.github.io/AI_HW4/) summarizes the experiments. The final pipeline scored **303/306 (99.02%)** on the fixed local validation split.
+The [final notebook](homework4.ipynb) runs the two Gemma 3 4B IT adapters and evaluates the fraction policies. The [published report](https://scorpion1355.github.io/AI_HW4/) summarizes the experiments. The final pipeline scored **303/306 (99.02%)** on the fixed local validation split.
 
 ## Published adapters
 
@@ -17,7 +17,7 @@ Each experiment used the same 306 validation problems. Compare scores within eac
 
 ### 1. Qwen3-to-Gemma distillation
 
-[Notebook Section 5](release/final_notebook/homework4.ipynb) uses Qwen3-4B-Instruct-2507 to propose calculator programs for the 1,102 fit problems. The verifier executes each proposal and checks its normalized answer against the training label. Of 952 verified programs, 488 entered the training mix alongside 488 supplied solutions and 126 answer-only targets. Gemma trained for 69 updates, then continued for 64 updates on real problems to produce Candidate B.
+[Notebook Section 5](homework4.ipynb) uses Qwen3-4B-Instruct-2507 to propose calculator programs for the 1,102 fit problems. The verifier executes each proposal and checks its normalized answer against the training label. Of 952 verified programs, 488 entered the training mix alongside 488 supplied solutions and 126 answer-only targets. Gemma trained for 69 updates, then continued for 64 updates on real problems to produce Candidate B.
 
 Section 6 covers a separate correction round. B-distill continued from B using verified programs and extra copies of corrections for earlier mistakes. Under the same final inference settings, this round fixed four answers and broke one, moving from 297 to 300 correct. That comparison measures the correction round alone.
 
@@ -35,7 +35,7 @@ The [matched training runs](src/hw4/syn_train.py) started from the same checkpoi
 
 ## Files and fixed-weight reproduction
 
-- [Standalone notebook](release/final_notebook/homework4.ipynb)
+- [Standalone notebook](homework4.ipynb)
 - [Report PDF](output/pdf/report.pdf)
 - [Report on the main branch](https://github.com/Scorpion1355/AI_HW4/blob/main/report.md)
 - [Tested package versions](release/candidate_b_requirements.txt)

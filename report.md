@@ -53,7 +53,7 @@ The calculator helped most once Gemma learned to write reliable expressions. I w
 
 ## Reproduction and selected submissions
 
-Open [homework4.ipynb](https://github.com/Scorpion1355/AI_HW4/blob/code/release/final_notebook/homework4.ipynb) on a BF16-capable CUDA GPU. Supply the course CSVs and pinned Gemma checkpoint. Set HW4_ADAPTER_B and HW4_ADAPTER_DISTILL to the corresponding adapter paths. Set HW4_MODE to validation and run all cells to reproduce the scores. Switch to full and rerun to generate my first choice, submission_fraction_retry.csv, and the alternative, submission_fraction_backup.csv.
+Open [homework4.ipynb](https://github.com/Scorpion1355/AI_HW4/blob/code/homework4.ipynb) on a BF16-capable CUDA GPU. Supply the course CSVs and pinned Gemma checkpoint. Set HW4_ADAPTER_B and HW4_ADAPTER_DISTILL to the corresponding adapter paths. Set HW4_MODE to validation and run all cells to reproduce the scores. Switch to full and rerun to generate my first choice, submission_fraction_retry.csv, and the alternative, submission_fraction_backup.csv.
 
 ## References
 
